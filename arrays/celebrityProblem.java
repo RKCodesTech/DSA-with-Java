@@ -1,4 +1,4 @@
-package arrays;
+
 
 public class celebrityProblem {
     public static void main(String[] args) {
