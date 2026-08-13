@@ -13,4 +13,4 @@ public class average {
         System.out.println(a);
     }
 }
-//i understand the logic
+//i understand the logic 
