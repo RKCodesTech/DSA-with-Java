@@ -22,7 +22,7 @@ import java.util.Stack;
                 }
             }
 
-            st.push(arr[idx]);   //push the current element in stack
+            st.push(arr[idx]);   //push the current element in stack 
         }
 
         return nge;
