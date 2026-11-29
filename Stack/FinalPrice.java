@@ -17,7 +17,7 @@ public class FinalPrice {
            }else{  
             dis[i]=prices[i];  //otherwise put same price
            }
-            st.push(prices[i]); // then push that new ele
+            st.push(prices[i]); // then push that new ele 
         } return dis;
     }
 }
