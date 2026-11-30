@@ -16,4 +16,4 @@ class DailyTemprature {
         }
         return output;
     } 
-}
+} 
