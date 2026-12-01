@@ -20,7 +20,7 @@ public class MaximumRectangle {
             else
                 nse[i]=st.peek();
 
-            st.push(i);
+            st.push(i); 
         }
         st.clear();
         // Previous Smaller Element
