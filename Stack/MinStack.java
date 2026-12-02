@@ -22,7 +22,7 @@ Stack<Integer> minSt;
        minSt.pop();  //pop from both minstack ans stack
     }
     
-    public int top() {
+    public int top() { 
         return st.peek();
     }
     
