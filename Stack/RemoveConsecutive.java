@@ -14,7 +14,7 @@ public class RemoveConsecutive {
         for(int i=0;i<s.length();i++){
             char ch=s.charAt(i);
            if(st.empty()||st.peek()!=ch){
-            st.push(ch);
+            st.push(ch); 
            }else{
             continue;
            }
