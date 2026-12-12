@@ -1,7 +1,7 @@
 package Stack;
 import java.util.*;
 public class ReverseStacnkMethod1 {
-  public static void main(String[] args) {
+  public static void main(String[] args) {   
     Stack<Integer> st= new Stack<>();
     Stack<Integer> st2= new Stack<>();
     Stack<Integer> st3= new Stack<>();
