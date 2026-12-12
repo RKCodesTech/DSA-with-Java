@@ -21,4 +21,4 @@ public class NextGreaterEle {
      }
 }
 //space complexity -o(n)
-//time complexity - o(n)
+//time complexity - o(n) 
