@@ -1,4 +1,4 @@
-package arrays;
+
 public class BestTimeToBuySellStock {
     public static int maxProfit(int[] prices) {
         int minPrice = Integer.MAX_VALUE;
