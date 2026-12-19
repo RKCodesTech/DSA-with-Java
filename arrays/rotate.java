@@ -34,7 +34,6 @@ public class rotate {
             i++;
             index--;
         }
-
         // Reverse remaining elements
         i = rotation;                            //logic - if arr is 1,2,3,4,5,6
                 //  if rotation of 3 reverse starting three eleme    3,2,1,4,5,6
@@ -66,4 +65,5 @@ public class rotate {
     }
 }
 
-
+// space complexity o(n)
+//Time Complexity o(1) //becase not creating extra array and using varibles temporarly
