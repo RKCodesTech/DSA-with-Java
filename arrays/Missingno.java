@@ -15,6 +15,6 @@ public class Missingno {
 
         return -1;
     }
-} {
-    
 }
+    
+
