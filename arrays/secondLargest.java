@@ -1,5 +1,3 @@
-package arrays;
-
 public class secondLargest {
     public static void main(String[] args) {
         int arr[] = {1, 0, 3, 6, 7};
