@@ -15,5 +15,6 @@ public class kadanes {
         System.out.println(maxSum);
     }
 }
-    
+// Timecomplexity -O(n)
+// Spacecomplexity -O(1)
 
