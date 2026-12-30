@@ -25,3 +25,5 @@ public class Segregate0s1s2Pointers {
 }
 
 }
+// TC O(N)
+// SC O(1)
