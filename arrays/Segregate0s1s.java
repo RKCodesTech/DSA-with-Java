@@ -24,3 +24,5 @@ public class Segregate0s1s {
         }
     }
 }
+// TC-O(N)
+//SC -O(1) 
